@@ -1,0 +1,66 @@
+#RutaExpress
+
+print('Datos de la lista del sistema. ')
+
+recorridos = {
+ 'R001': ['Santiago', 'valparaiso', 120, 'dia', True],
+ 'R002': ['santiago', 'concepcion', 500, 'cama', 'noche', True],
+ 'R003': ['La Serena', 'coquinbo', 15, 'normal', 'dia', False],
+ 'R004': ['Temuco', 'Valdivia', 165, 'Semi-cama', 'dia', True],
+ 'R005': ['Iquique', 'Arica', 310, 'cama', 'noche', False],
+ 'R006': ['Santiago', 'Rancagua', 90, 'normal', 'dia', True],
+}
+
+print('datos de la venta')
+'Diccionario de ventas'
+
+Venta = {
+ 'R001': [7990, 90],
+ 'R002': [25990, 0],
+ 'R003': [1990, 35],
+ 'R004': [12990, 8],
+ 'R005': [18990, 3],
+ 'R006': [4990, 12],
+}
+
+# Menu 1: asientos por ciudad de origen
+def asientos_origen(origen):
+    print('solicitar al usuario que busque un pasajero por asiento de origen.')
+
+# Menu 2: busqueda de recorrido por rango de precio
+def busqueda_precio(p_min,p_max):
+  print('Recibir un precio minimo y maximo como parametro, estos valores deben ser mayores a cero y el p_min menor o igual al p_max.')
+  
+# Menu 3: Actualizar precio de recorrido
+  def buscar_codigo(codigo):
+   print('Retornar True si el codigo existe, o False si el codigo no existe.')
+def actualizar_precio(codigo,Nuevo_Codigo):
+    print('verificar si el codigo existe')
+    print('si el codigo ya existe, actualizar el precio en el diccionario y retornar true. ')
+    print('Si el codigo no existe, retornar False. ')
+    if print('El Programa Principal debe llamar a Actualizar_precio. '):
+
+# Menu 4: agregar Recorrido
+ def agregar_Recorrido(codigo, origen, Destino, distancia, tipo_bus, Servicio, tiene_Wifi, precio, asientos):
+   print('Registrar en ambos diccionarios y retornar True si el codigo ya existia O retornar False si no existe, el programa debe registrar principal muestra "recorido agregado" o " El codigo ya existe". ')
+
+# Menu 5: Eliminar recorrido
+def Buscar_Codigo(Codigo):
+   print('Verificar la existencia del codigo')
+   print('Si el codigo existe, elimina el registro en ambos diccionarios y retornar True. ')
+   print('en caso el codigo no exista retorne False. ')
+
+# Menu 6: Salir
+print('Finalizar Programa')
+break
+
+
+
+
+
+
+
+
+
+
+
